@@ -1,1 +1,2 @@
-return amount * 0.20
+ return amount * 0.15
+
